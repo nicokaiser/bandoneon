@@ -23,7 +23,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "@unhead/vue": "^3.4.3",
+    "@unhead/vue": "^3.5.5",
     "petite-vue-i18n": "^11.4.24",
     "pinia": "^4.1.0",
     "tailwindcss": "^4.3.5",
