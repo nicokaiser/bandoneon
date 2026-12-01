@@ -44,7 +44,7 @@
     "jsdom": "^31.0.1",
     "npm-run-all2": "^9.1.0",
     "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.96.0",
     "typescript": "npm:typescript-native-bridge@^6.0.3-bridge.19.tsgo.7.0.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.3.14"
