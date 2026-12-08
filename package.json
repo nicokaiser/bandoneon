@@ -20,7 +20,9 @@
     "lint": "oxlint",
     "format": "oxfmt",
     "generate-pwa-assets": "pwa-assets-generator",
-    "test": "vitest"
+    "test": "vitest",
+    "predeploy": "npm run build",
+    "deploy": "rclone sync --config /notfound --progress --sftp-host server.kaiser.me --sftp-port 2222 --sftp-user nico dist/ :sftp:/srv/www/bandoneon.app/"
   },
   "dependencies": {
     "@unhead/vue": "^3.5.5",
