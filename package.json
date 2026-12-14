@@ -43,7 +43,7 @@
     "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "npm-run-all2": "^9.1.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
