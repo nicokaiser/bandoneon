@@ -26,30 +26,30 @@
   },
   "dependencies": {
     "@unhead/vue": "^3.5.5",
-    "petite-vue-i18n": "^11.4.27",
-    "pinia": "^4.1.0",
+    "petite-vue-i18n": "^11.5.2",
+    "pinia": "^4.1.1",
     "tailwindcss": "^4.3.5",
     "tonal": "6.19.1",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-plugin-pwa": "^2.0.0",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.2"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@tsconfig/node26": "^26.0.2",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "npm:typescript-native-bridge@^6.0.3-bridge.23.tsgo.7.0.2",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.3"
   },
   "overrides": {
     "typescript": "$typescript"
