@@ -47,7 +47,7 @@
     "npm-run-all2": "^9.1.0",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
-    "typescript": "npm:typescript-native-bridge@^6.0.3-bridge.23.tsgo.7.0.2",
+    "typescript": "npm:typescript-native-bridge@^6.0.3-tsgo.7.1.2.bridge.3",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.5"
   },
