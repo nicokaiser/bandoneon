@@ -41,7 +41,7 @@
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
     "@vite-pwa/assets-generator": "^2.0.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "jsdom": "^31.3.0",
     "npm-run-all2": "^9.1.0",
